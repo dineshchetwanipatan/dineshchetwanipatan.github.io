@@ -6,11 +6,3 @@
         "sha256_cert_fingerprints": ["05:A4:CF:26:A8:6B:E2:FF:FB:FA:E6:3E:0E:61:5C:58:6B:BD:DE:42:6D:AE:D8:4E:09:7B:F4:FF:D2:31:97:9C"]
       }
     }]
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.bhavyachetwani.pocketparty",
-        "sha256_cert_fingerprints": ["05:A4:CF:26:A8:6B:E2:FF:FB:FA:E6:3E:0E:61:5C:58:6B:BD:DE:42:6D:AE:D8:4E:09:7B:F4:FF:D2:31:97:9C"]
-      }
-    }]
