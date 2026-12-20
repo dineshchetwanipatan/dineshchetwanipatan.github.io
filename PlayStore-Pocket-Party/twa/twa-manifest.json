@@ -1,0 +1,22 @@
+{
+  "packageId": "com.bhavyachetwani.pocketparty",
+  "host": "YOUR-SITE.github.io",
+  "name": "Pocket Party: 48 Games",
+  "launcherName": "Pocket Party",
+  "display": "standalone",
+  "orientation": "portrait",
+  "themeColor": "#FFD23F",
+  "navigationColor": "#FFD23F",
+  "backgroundColor": "#FFF4D9",
+  "startUrl": "/index.html",
+  "iconUrl": "https://YOUR-SITE.github.io/icons/icon-512.png",
+  "maskableIconUrl": "https://YOUR-SITE.github.io/icons/icon-maskable-512.png",
+  "webManifestUrl": "https://YOUR-SITE.github.io/manifest.webmanifest",
+  "enableNotifications": false,
+  "appVersion": "1.0.0",
+  "appVersionCode": 1,
+  "fallbackType": "customtabs",
+  "features": { "playBilling": { "enabled": true } },
+  "alphaDependencies": { "enabled": true },
+  "signingKey": { "path": "./android.keystore", "alias": "pocketparty" }
+}

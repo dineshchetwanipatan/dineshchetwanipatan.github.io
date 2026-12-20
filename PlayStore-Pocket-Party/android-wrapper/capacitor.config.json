@@ -1,0 +1,7 @@
+{
+  "appId": "com.bhavyachetwani.pocketparty",
+  "appName": "Pocket Party",
+  "webDir": "www",
+  "backgroundColor": "#FFF4D9",
+  "android": { "allowMixedContent": false }
+}
