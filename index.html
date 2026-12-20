@@ -74,7 +74,10 @@ html, body { overflow-x: hidden; } .overlay { overflow-x: hidden; } .pbox, .pane
 .pfnote { margin: 10px 0 0; font: 600 11px/1.35 var(--font-body); color: #CDB9F5; text-align: center; }
 @media (max-height: 460px) { #profile .pbox { max-height: 98%; } .pfav { width: 64px; height: 64px; font-size: 28px; } .pfc b { font-size: 20px; } }
 @media (prefers-reduced-motion: reduce) { #profBtn, #profBtn:active { transition: none !important; transform: none !important; } }
-</style></head><body>
+</style><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<script>if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); }); }</script>
+</head><body>
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pocket Party</title>
