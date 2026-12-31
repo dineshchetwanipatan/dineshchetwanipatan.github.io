@@ -1,8 +1,14 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.bhavyachetwani.pocketparty",
-        "sha256_cert_fingerprints": ["05:A4:CF:26:A8:6B:E2:FF:FB:FA:E6:3E:0E:61:5C:58:6B:BD:DE:42:6D:AE:D8:4E:09:7B:F4:FF:D2:31:97:9C"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bhavyachetwani.pocketparty",
+      "sha256_cert_fingerprints": [
+        "0E:79:47:AD:AE:CB:E1:F2:24:A2:3E:D1:07:CE:56:C5:72:5B:92:75:95:C7:47:4F:2C:ED:F3:F2:0C:13:B9:E6",
+        "2D:4A:7C:4A:A0:66:0D:B1:87:20:9A:FB:5E:7E:27:66:0E:7B:10:74:93:E3:45:AB:12:94:48:7A:0C:04:3A:18",
+        "0C:2A:29:4F:DC:D2:4E:26:58:DE:E2:48:59:26:6E:87:82:9C:82:42:7B:89:3B:8B:15:F2:30:2E:71:60:FA:85"
+      ]
+    }
+  }
+]
