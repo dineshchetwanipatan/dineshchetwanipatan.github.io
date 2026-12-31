@@ -77,6 +77,14 @@ html, body { overflow-x: hidden; } .overlay { overflow-x: hidden; } .pbox, .pane
 </style><link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <script>if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); }); }</script>
+<style id="pp-homefix">
+#home .homecoin .sbadge{display:none}
+@media (orientation:portrait){#home.overlay{padding-top:112px;padding-bottom:8px;align-items:safe center}
+#home .panel{gap:6px;padding-top:8px;padding-bottom:10px;max-height:none;flex-shrink:0}
+#home .hhero{display:none}
+#home .panel h1{margin:2px 0}
+#home .go.bigpick{min-height:58px}}
+</style>
 </head><body>
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -1395,7 +1403,7 @@ window.PPM=(function(){
   }
   function setTrack(name) { if (MU.track === name) return; stopLoop(); MU.track = name; MU.step = 0; if (AC) MU.next = AC.currentTime + 0.08; applyGain(); ensureLoop(name); }
   function musicStart() { if (!ensureAC()) return; if (!MU.timer) MU.timer = setInterval(musicTick, 30); MU.next = Math.max(MU.next, AC.currentTime + 0.05); if (MU.track) ensureLoop(MU.track); }
-  function paintMusic() { const b = $('musicBtn'); if (b) { b.style.opacity = musicOn ? 1 : 0.5; b.setAttribute('aria-pressed', String(!musicOn)); b.innerHTML = musicOn ? '&#9835;' : '&#9835;&#x338;'; } applyGain(); }
+  function paintMusic() { const b = $('musicBtn'); if (b) { b.style.opacity = musicOn ? 1 : 0.5; b.setAttribute('aria-pressed', String(!musicOn)); b.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" style="display:block;margin:auto"><path d="M9 17V5l10-2v12" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="6.5" cy="17" r="3" fill="currentColor"/><circle cx="16.5" cy="15" r="3" fill="currentColor"/>' + (musicOn ? '' : '<path d="M3 3l18 18" stroke="currentColor" stroke-width="2.6"/>') + '</svg>'; } applyGain(); }
   const introOver = () => { const sp = document.getElementById('splash'); return !sp || sp.classList.contains('out'); };
   const fanfare = () => { [523, 659, 784, 1047, 784, 1047, 1319].forEach((f, k) => setTimeout(() => snd(f, 0.22, 'triangle', 0.1), k * 110)); };
 
